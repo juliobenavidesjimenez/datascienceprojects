@@ -17,10 +17,10 @@ I'm a data-minded IT professional with a background in Business Informatics (B.S
 
 ## 📂 Featured Projects
 
-### 🔧 [Predicting customer churn for a telecommunications company using machine learning]
+### 🔧 Predicting customer churn for a telecommunications company using machine learning
 Predicting customer churn for a telecommunications company using machine learning.
 
-### 🌊 [Surf Conditions Predictor](./project-2-surf-weather-predictor)
+### 🌊 Surf Conditions Predictor
 A small machine learning project to predict surf-friendly days based on weather and wave data.
 
 ---
