@@ -17,14 +17,11 @@ I'm a data-minded IT professional with a background in Business Informatics (B.S
 
 ## 📂 Featured Projects
 
-### 🔧 [IT Ticket Analysis](./project-1-ticket-analysis)
-Analyzing a dataset of IT support tickets to uncover trends, team performance, and improvement suggestions.
+### 🔧 [Predicting customer churn for a telecommunications company using machine learning](./telco-churn-prediction)
+Predicting customer churn for a telecommunications company using machine learning.
 
 ### 🌊 [Surf Conditions Predictor](./project-2-surf-weather-predictor)
 A small machine learning project to predict surf-friendly days based on weather and wave data.
-
-### 💸 [Personal Finance Dashboard](./project-3-financial-dashboard)
-A data dashboard to track and visualize monthly income, spending, and saving behavior.
 
 ---
 
